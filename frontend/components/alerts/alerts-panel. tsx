@@ -1,0 +1,61 @@
+const alerts = [
+  {
+    level: "CRITICAL",
+    message: "Billing anomaly detected"
+  },
+  {
+    level: "HIGH",
+    message: "Controlled substance spike"
+  },
+  {
+    level: "MEDIUM",
+    message: "Provider location mismatch"
+  }
+]
+
+export default function AlertsPanel() {
+
+  return (
+
+    <div className="
+      bg-zinc-900
+      border
+      border-zinc-800
+      rounded-2xl
+      p-6
+    ">
+
+      <h2 className="text-2xl font-bold mb-6">
+        Threat Alerts
+      </h2>
+
+      <div className="space-y-4">
+
+        {alerts.map((alert, i) => (
+
+          <div
+            key={i}
+            className="bg-zinc-950 rounded-xl p-4"
+          >
+
+            <div className="flex justify-between">
+
+              <span className="text-red-400 font-bold">
+                {alert.level}
+              </span>
+
+            </div>
+
+            <p className="mt-2 text-zinc-300">
+              {alert.message}
+            </p>
+
+          </div>
+
+        ))}
+
+      </div>
+
+    </div>
+  )
+}

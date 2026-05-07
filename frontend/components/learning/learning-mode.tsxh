@@ -1,0 +1,75 @@
+"use client"
+
+import { useState } from "react"
+
+export default function LearningMode() {
+
+  const [enabled, setEnabled] = useState(false)
+
+  return (
+
+    <div className="
+      bg-zinc-900
+      border
+      border-zinc-800
+      rounded-2xl
+      p-6
+    ">
+
+      <div className="flex justify-between items-center">
+
+        <div>
+
+          <h2 className="text-2xl font-bold">
+            Learning Mode
+          </h2>
+
+          <p className="text-zinc-400 mt-2">
+            Narrative systems visualization layer
+          </p>
+
+        </div>
+
+        <button
+          onClick={() => setEnabled(!enabled)}
+          className="
+            bg-cyan-500
+            text-black
+            px-5
+            py-2
+            rounded-xl
+            font-bold
+          "
+        >
+          {enabled ? "ON" : "OFF"}
+        </button>
+
+      </div>
+
+      {enabled && (
+
+        <div className="grid grid-cols-2 gap-4 mt-6">
+
+          <div className="bg-zinc-950 rounded-xl p-4">
+            ⚡ SilverSliver = API Transport Layer
+          </div>
+
+          <div className="bg-zinc-950 rounded-xl p-4">
+            🛡 Ultraform = Core Risk Engine
+          </div>
+
+          <div className="bg-zinc-950 rounded-xl p-4">
+            🧠 Cyberion = AI Analytics
+          </div>
+
+          <div className="bg-zinc-950 rounded-xl p-4">
+            👁 Oraclix = Monitoring System
+          </div>
+
+        </div>
+
+      )}
+
+    </div>
+  )
+}
