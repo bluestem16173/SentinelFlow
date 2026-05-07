@@ -1,0 +1,6 @@
+claim_id,provider,amount,status,days_to_pay
+1,Clinic A,1200,PAID,12
+2,Clinic B,800,DENIED,0
+3,Clinic A,1500,PAID,30
+4,Clinic C,500,DENIED,0
+5,Clinic B,900,PAID,18
